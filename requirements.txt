@@ -1,0 +1,4 @@
+numpy
+matplotlib
+scikit-learn   # only for the built-in dataset
+pandas         # only when using --csv
